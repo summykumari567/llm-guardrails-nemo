@@ -1,0 +1,3 @@
+define flow check_topic
+    user asks about politics
+    bot say "Sorry, I cannot answer political questions."

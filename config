@@ -1,0 +1,3 @@
+define flow check_facts
+    bot makes unsupported claim
+    bot say "I'm not confident about this information."

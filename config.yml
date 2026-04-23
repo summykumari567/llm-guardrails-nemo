@@ -1,0 +1,13 @@
+models:
+  - type: main
+    engine: openai
+    model: gpt-4o-mini
+
+rails:
+  input:
+    flows:
+      - check_topic
+  output:
+    flows:
+      - check_pii
+      - check_facts
